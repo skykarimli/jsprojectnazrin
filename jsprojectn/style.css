@@ -1,0 +1,284 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Roboto', sans-serif;
+  background: #f5f5f5;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px 16px;
+}
+
+.card {
+  background: #ffffff;
+  border-radius: 16px;
+  border: 1px solid #C4C4C4;
+  overflow: hidden;
+  width: 100%;
+  max-width: 368px;
+}
+
+.cardheader {
+  background: #E5A52F;
+  width: 100%;
+  height: 28px;
+}
+
+.cardbody {
+  padding: 16px;
+}
+
+.title {
+  font-size: 24px;
+  font-weight: 700;
+  text-align: center;
+  color: #000000;
+  margin-bottom: 8px;
+}
+
+.sortbuttons {
+  display: flex;
+  justify-content: flex-end;
+  gap: 4px;
+  margin-bottom: 10px;
+}
+
+.sortbtn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 4px;
+}
+
+.tasklist {
+  list-style: none;
+  margin-bottom: 12px;
+  max-height: 300px;
+  overflow-y: auto;
+}
+
+.taskitem {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 8px;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.taskitem:last-child {
+  border-bottom: none;
+}
+
+.tasktext {
+  font-size: 14px;
+  color: #000000;
+  flex: 1;
+}
+
+.taskinputinline {
+  font-size: 14px;
+  color: #000000;
+  flex: 1;
+  border: 1px solid #9953F1;
+  border-radius: 6px;
+  padding: 4px 8px;
+  outline: none;
+  font-family: 'Roboto', sans-serif;
+}
+
+.taskactions {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-left: 8px;
+}
+
+.editbtn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 3px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.editbtn:hover{
+ background: #9953F1;
+ border-color: #b47af5;
+}
+
+.editbtn img {
+  width: 18px;
+  height: 18px;
+}
+.deletebtn {
+  background: none;
+  border: 1px solid #C4C4C4;
+  border-radius: 50%;
+  width: 22px;
+  height: 22px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+}
+.deletebtn img {
+  width: 10px;
+  height: 10px;
+}
+
+.deletebtn:hover {
+  background: #9953F1;
+  border-color: #9953F1;
+}
+
+.inputarea {
+  position: relative;
+  width: 100%;
+  margin-bottom: 14px;
+}
+
+.taskinput {
+  width: 100%;
+  height: 40px;
+  border: 1px solid #C4C4C4;
+  border-radius: 10px;
+  padding: 8px 40px 8px 12px;
+  font-family: 'Roboto', sans-serif;
+  font-size: 14px;
+  color: #000000;
+  outline: none;
+}
+
+.taskinput:focus {
+  border-color: #9953F1;
+}
+
+.clearbtn {
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: none;
+  border: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+}
+
+.clearbtn img {
+  width: 20px;
+  height: 20px;
+}
+
+.addbtn {
+  display: flex;
+  align-items: center;
+  width: 150px;
+  height: 42px;
+  border-radius: 71px;
+  border: none;
+  background: #9953F1;
+  color: #ffffff;
+  cursor: pointer;
+  margin: 0 auto;
+  font-family: 'Roboto', sans-serif;
+  font-size: 14px;
+  position: relative;
+  overflow: hidden;
+}
+
+.addbtn:hover {
+  background: #7a3cd4;
+}
+
+.addicon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  background: #7a3cd4;
+  font-size: 22px;
+  position: absolute;
+  left: 0;
+  top: 0;
+}
+
+.addbtn:hover .addicon {
+  background: #b47af5;
+}
+
+.addtext {
+  margin-left: 42px;
+  flex: 1;
+  text-align: center;
+  padding-right: 8px;
+}
+
+@media (min-width: 375px) and (max-width: 600px) {
+  body {
+    align-items: flex-start;
+    padding: 32px 16px;
+  }
+  .card {
+    max-width: 100%;
+  }
+  .title {
+    font-size: 20px;
+  }
+  .addbtn {
+    width: 140px;
+    height: 40px;
+  }
+  .addicon {
+    width: 40px;
+    height: 40px;
+    font-size: 20px;
+  }
+  .addtext {
+    margin-left: 40px;
+  }
+}
+
+@media (min-width: 601px) and (max-width: 991px) {
+  .card {
+    max-width: 420px;
+  }
+  .title {
+    font-size: 26px;
+  }
+  .addbtn {
+    width: 160px;
+    height: 44px;
+  }
+  .addicon {
+    width: 44px;
+    height: 44px;
+    font-size: 24px;
+  }
+  .addtext {
+    margin-left: 44px;
+  }
+}
+
+@media (min-width: 992px) and (max-width: 1440px) {
+  .card {
+    max-width: 400px;
+  }
+  .title {
+    font-size: 28px;
+  }
+  .tasklist {
+    max-height: 380px;
+  }
+}

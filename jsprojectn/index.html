@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Task Tracker</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+  <div class="card">
+    <div class="cardheader"></div>
+
+    <div class="cardbody">
+      <h1 class="title">Task Tracker</h1>
+
+      <div class="sortbuttons">
+        <button class="sortbtn active" id="sortAsc">
+          <img src="imagesn/greyup.svg" alt="Sort ascending"/>
+        </button>
+        <button class="sortbtn" id="sortDesc">
+          <img src="imagesn/greydown.svg" alt="Sort descending"/>
+        </button>
+      </div>
+
+      <ul class="tasklist" id="taskList"></ul>
+
+      <div class="inputarea">
+        <input type="text" id="taskInput" class="taskinput" placeholder=" "/>
+        <button class="clearbtn" id="clearBtn">
+          <img src="imagesn/greyclear.svg" alt="Clear"/>
+        </button>
+      </div>
+
+      <button class="addbtn" id="addBtn">
+        <span class="addicon">+</span>
+        <span class="addtext">Add</span>
+      </button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
